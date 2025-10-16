@@ -6,7 +6,7 @@
 </div> -->
 <div align="center">
   <a href="https://github.com/ajinkyapatil008">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=5ED4F3&width=450&lines=Code+is+the+Language+of+Creation+🚀;Building+Solutions+with+[Your+Favorite+Tech];Welcome+to+my+GitHub+Profile!" alt="Typing SVG Banner">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=5ED4F3&width=450&lines=Code+is+the+Language+of+Creation+🚀;Building+Solutions+with+Java+and+JS;Welcome+to+my+GitHub+Profile!" alt="Typing SVG Banner">
   </a>
 </div>
 
